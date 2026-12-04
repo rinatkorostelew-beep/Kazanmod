@@ -1,0 +1,289 @@
+# ============================================================
+#  Kazan Weapons — характеристики оружия и боеприпасов
+#  Названия, описания — MiniMessage. Звуки: "ключ, громкость, тон".
+#  Ключи kazanweapons:* — звуки из ресурспака; можно заменить на любые
+#  ванильные (например "minecraft:entity.generic.explode, 1.0, 1.5").
+#  Урон указан в половинках сердца (20 = полная шкала здоровья игрока).
+# ============================================================
+
+weapons:
+
+  # ---------------- БЛИЖНИЙ БОЙ ----------------
+  bat:
+    enabled: true
+    type: MELEE
+    name: "<#c8a165>Бейсбольная бита"
+    description:
+      - "Деревянная бита из соседнего двора."
+      - "Старый аргумент в споре."
+    rarity: COMMON
+    durability: 150
+    damage: 6.0
+    attack-speed: 1.0        # ударов в секунду
+    reach: 3.0               # дальность удара в блоках
+    knockback: 0.7
+    sounds:
+      swing: "minecraft:entity.player.attack.sweep, 0.7, 0.8"
+      hit: "minecraft:block.wood.break, 0.9, 0.7"
+      hit-player: "minecraft:entity.player.attack.knockback, 1.0, 0.7"
+
+  knuckles:
+    enabled: true
+    type: MELEE
+    name: "<#b8bcc4>Кастет"
+    description:
+      - "Тяжёлый металлический кастет."
+      - "Быстро и совсем рядом."
+    rarity: COMMON
+    durability: 200
+    damage: 3.5
+    attack-speed: 3.0
+    reach: 2.2
+    knockback: 0.15
+    sounds:
+      swing: "minecraft:entity.player.attack.weak, 0.6, 1.3"
+      hit: "minecraft:block.chain.hit, 0.8, 1.2"
+      hit-player: "minecraft:entity.player.attack.strong, 0.9, 1.1"
+
+  knife:
+    enabled: true
+    type: MELEE
+    name: "<#9fb3c8>Складной нож"
+    description:
+      - "Компактный нож с чёрной рукояткой."
+      - "Лежит в кармане куртки."
+    rarity: UNCOMMON
+    durability: 100
+    damage: 5.0
+    attack-speed: 1.6
+    reach: 2.5
+    knockback: 0.1
+    sounds:
+      swing: "minecraft:entity.player.attack.sweep, 0.5, 1.6"
+      hit: "minecraft:entity.player.attack.crit, 0.6, 1.5"
+      hit-player: "minecraft:entity.player.attack.crit, 0.8, 1.3"
+
+  shiv:
+    enabled: true
+    type: MELEE
+    name: "<#8a7f72>Заточка"
+    description:
+      - "Самодельная, из арматуры и изоленты."
+      - "Долго не прослужит."
+    rarity: COMMON
+    durability: 35
+    damage: 4.0
+    attack-speed: 1.8
+    reach: 2.3
+    knockback: 0.05
+    sounds:
+      swing: "minecraft:entity.player.attack.weak, 0.5, 1.5"
+      hit: "minecraft:entity.player.attack.crit, 0.5, 1.7"
+      hit-player: "minecraft:entity.player.attack.crit, 0.7, 1.4"
+
+  katana:
+    enabled: true
+    type: MELEE
+    name: "<#e0e6ee>Катана"
+    description:
+      - "Длинный клинок с обмоткой рукояти."
+      - "Редкость на улицах города."
+    rarity: LEGENDARY
+    durability: 250
+    damage: 10.0
+    attack-speed: 0.8
+    reach: 3.4               # больше 3.0 — удар работает и «в воздух» (проверка на сервере)
+    knockback: 0.3
+    sweep-effect: true       # дуга-замах частицами при ударе
+    sounds:
+      swing: "minecraft:item.trident.throw, 0.6, 1.9"
+      hit: "minecraft:entity.player.attack.sweep, 1.0, 0.9"
+      hit-player: "minecraft:entity.player.attack.strong, 1.0, 0.9"
+
+  baton:
+    enabled: true
+    type: MELEE
+    name: "<#6c7480>Тяжёлая дубинка"
+    description:
+      - "Тёмная металлическая дубинка"
+      - "с боковой рукоятью."
+    rarity: UNCOMMON
+    durability: 300
+    damage: 5.5
+    attack-speed: 1.1
+    reach: 2.9
+    knockback: 0.8
+    sounds:
+      swing: "minecraft:entity.player.attack.sweep, 0.7, 0.6"
+      hit: "minecraft:block.anvil.land, 0.35, 1.6"
+      hit-player: "minecraft:entity.iron_golem.attack, 0.9, 1.2"
+
+  # ---------------- ОГНЕСТРЕЛЬНОЕ (вымышленные игровые механики) ----------------
+  pistol:
+    enabled: true
+    type: GUN
+    name: "<#d0d4da>Пистолет «Кама»"
+    description:
+      - "Лёгкий самозарядный пистолет."
+      - "Надёжен и недорог."
+    rarity: UNCOMMON
+    ammo-type: pistol
+    durability: 500
+    wear-per-shot: 1
+    damage: 7.0
+    magazine-size: 12
+    reload-time: 2.0         # секунд
+    fire-rate: 0.25          # секунд между выстрелами
+    spread: 1.5              # градусов
+    range: 40
+    auto: false
+    headshot-multiplier: 1.5
+    falloff-min: 0.7         # множитель урона на максимальной дальности (1.0 — без спада)
+    knockback: 0.15
+    recoil: 1.2
+    sounds:
+      shot: "kazanweapons:gun.pistol.shot, 1.0, 1.0"
+      reload-start: "kazanweapons:gun.mag.out, 0.8, 1.0"
+      reload-end: "kazanweapons:gun.mag.in, 0.9, 1.0"
+      empty: "kazanweapons:gun.empty, 0.8, 1.0"
+
+  revolver:
+    enabled: true
+    type: GUN
+    name: "<#c9a14a>Револьвер «Идель»"
+    description:
+      - "Шестизарядный барабанный револьвер."
+      - "Редкий и тяжёлый на спуске."
+    rarity: RARE
+    ammo-type: revolver
+    durability: 450
+    wear-per-shot: 1
+    damage: 11.0
+    magazine-size: 6
+    reload-time: 3.2
+    fire-rate: 0.6
+    spread: 0.8
+    range: 50
+    auto: false
+    headshot-multiplier: 1.6
+    falloff-min: 0.75
+    knockback: 0.3
+    recoil: 2.5
+    sounds:
+      shot: "kazanweapons:gun.revolver.shot, 1.0, 1.0"
+      reload-start: "kazanweapons:gun.cylinder.open, 0.8, 1.0"
+      reload-end: "kazanweapons:gun.cylinder.close, 0.9, 1.0"
+      empty: "kazanweapons:gun.empty, 0.8, 0.9"
+
+  smg:
+    enabled: true
+    type: GUN
+    name: "<#9aa3ad>Пистолет-пулемёт «Казанка»"
+    description:
+      - "Компактный, с проволочным прикладом."
+      - "Зажмите ПКМ для автоматического огня."
+    rarity: RARE
+    ammo-type: pistol
+    durability: 700
+    wear-per-shot: 1
+    damage: 4.0
+    magazine-size: 30
+    reload-time: 2.6
+    fire-rate: 0.1
+    spread: 3.0
+    range: 30
+    auto: true
+    headshot-multiplier: 1.4
+    falloff-min: 0.5
+    knockback: 0.05
+    recoil: 0.6
+    sounds:
+      shot: "kazanweapons:gun.smg.shot, 0.8, 1.0"
+      reload-start: "kazanweapons:gun.mag.out, 0.8, 0.9"
+      reload-end: "kazanweapons:gun.mag.in, 0.9, 0.9"
+      empty: "kazanweapons:gun.empty, 0.8, 1.1"
+
+  shotgun:
+    enabled: true
+    type: GUN
+    name: "<#a8794a>Дробовик «Булак»"
+    description:
+      - "Помповый дробовик с деревянным прикладом."
+      - "Страшен вблизи."
+    rarity: RARE
+    ammo-type: shotgun
+    durability: 400
+    wear-per-shot: 2
+    damage: 2.2              # урон ОДНОЙ дробинки
+    pellets: 8
+    magazine-size: 6
+    reload-time: 3.5
+    fire-rate: 0.9
+    spread: 7.0
+    range: 18
+    auto: false
+    headshot-multiplier: 1.25
+    falloff-min: 0.4
+    knockback: 0.5
+    recoil: 3.5
+    sounds:
+      shot: "kazanweapons:gun.shotgun.shot, 1.0, 1.0"
+      reload-start: "kazanweapons:gun.shell.load, 0.8, 1.0"
+      reload-end: "kazanweapons:gun.pump, 1.0, 1.0"
+      empty: "kazanweapons:gun.empty, 0.8, 0.8"
+
+  rifle:
+    enabled: true
+    type: GUN
+    name: "<#8c9a6b>Автомат «Кабан»"
+    description:
+      - "Автомат с деревянным цевьём"
+      - "и изогнутым магазином."
+    rarity: EPIC
+    ammo-type: rifle
+    durability: 800
+    wear-per-shot: 1
+    damage: 8.0
+    magazine-size: 30
+    reload-time: 3.0
+    fire-rate: 0.15
+    spread: 2.0
+    range: 60
+    auto: true
+    headshot-multiplier: 1.5
+    falloff-min: 0.7
+    knockback: 0.2
+    recoil: 1.0
+    sounds:
+      shot: "kazanweapons:gun.rifle.shot, 1.0, 1.0"
+      reload-start: "kazanweapons:gun.mag.out, 0.9, 0.8"
+      reload-end: "kazanweapons:gun.mag.in, 1.0, 0.8"
+      empty: "kazanweapons:gun.empty, 0.8, 0.9"
+
+# ---------------- БОЕПРИПАСЫ ----------------
+# Выдача: /kw give <игрок> ammo_<тип> [количество]
+ammo:
+  pistol:
+    name: "<#d8b66a>Пистолетные патроны"
+    description:
+      - "Для пистолета и пистолета-пулемёта."
+    rarity: COMMON
+    pack-size: 24
+  revolver:
+    name: "<#d8b66a>Револьверные патроны"
+    description:
+      - "Крупные патроны для барабана."
+    rarity: UNCOMMON
+    pack-size: 12
+  shotgun:
+    name: "<#d8b66a>Дробовые патроны"
+    description:
+      - "Красные гильзы с дробью."
+    rarity: COMMON
+    pack-size: 12
+  rifle:
+    name: "<#d8b66a>Автоматные патроны"
+    description:
+      - "Для автомата «Кабан»."
+    rarity: UNCOMMON
+    pack-size: 30

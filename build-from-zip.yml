@@ -1,0 +1,33 @@
+name: Build KazanWeapons from ZIP
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack source
+        run: |
+          unzip -q KazanWeapons-Source.zip -d _src
+          ls _src
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+      - name: Build JAR
+        working-directory: _src/KazanWeapons
+        run: gradle build --no-daemon --console=plain 2>&1 | tee ../../build.log
+      - name: Upload JAR
+        uses: actions/upload-artifact@v4
+        with:
+          name: KazanWeapons-jar
+          path: _src/KazanWeapons/build/libs/*.jar
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log

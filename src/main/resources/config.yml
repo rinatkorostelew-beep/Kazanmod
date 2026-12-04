@@ -1,0 +1,46 @@
+# ============================================================
+#  Kazan Weapons — основной конфиг
+#  Характеристики оружия лежат в weapons.yml, тексты — в messages.yml
+#  После правок: /kw reload
+# ============================================================
+
+pvp:
+  enabled: true              # false — урон по игрокам от оружия отключён
+  disabled-worlds: []        # миры, где PvP от оружия запрещён, например [spawn, lobby]
+  damage-mobs: true          # разрешён ли урон по мобам/NPC
+
+security:
+  sign-items: true           # подписывать предметы (HMAC, ключ в secret.key) — защита от подделки через NBT/команды
+  reach-tolerance: 0.6       # допуск дальности удара (блоки) на лаги
+  cooldown-tolerance-ms: 40  # допуск по времени между ударами на лаги
+
+give-max-amount: 64          # максимум предметов за одну команду /kw give
+
+guns:
+  start-loaded: true         # выданное оружие уже заряжено
+  auto-reload: false         # автоматическая перезарядка при пустом магазине
+  hold-grace-ms: 250         # через сколько мс после последнего клика ПКМ прекращается автоогонь
+  spread-sprint: 1.8         # множитель разброса в беге
+  spread-sneak: 0.6          # множитель разброса пока игрок крадётся
+  spread-air: 2.0            # множитель разброса в прыжке/падении
+  recoil: false              # лёгкая отдача камеры (экспериментально)
+  hit-sound: "minecraft:entity.arrow.hit_player, 0.7, 1.5"
+  headshot-sound: "minecraft:entity.player.levelup, 0.5, 2.0"
+
+effects:
+  tracers: false             # частицы-трассеры (нагружает клиентов при большом онлайне)
+  blood-particles: true
+  impact-particles: true
+
+hud:
+  enabled: true
+  interval-ticks: 3          # как часто обновлять панель патронов
+
+resource-pack:
+  enabled: false             # true — отправлять ресурспак при входе
+  url: ""                    # прямая ссылка на ZIP ресурспака
+  sha1: ""                   # SHA-1 ZIP (40 hex-символов)
+  uuid: "7c0b0b3e-5d6a-4c52-9a3f-1d2b8e4f6a90"
+  force: false               # true — кикать при отказе
+  delay-ticks: 20
+  prompt: "<gray>Kazan Weapons: <white>модели и звуки оружия"

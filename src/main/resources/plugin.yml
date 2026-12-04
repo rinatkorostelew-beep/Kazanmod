@@ -1,0 +1,24 @@
+name: KazanWeapons
+version: '${version}'
+main: ru.kazan.weapons.KazanWeapons
+api-version: '1.21'
+description: Оружие для RP-сервера в стиле Казани 2000-х
+authors: [KazanWeapons]
+commands:
+  kw:
+    description: Команды Kazan Weapons
+    usage: /kw help
+    aliases: [kazanweapons, kazanw]
+permissions:
+  kazanweapons.admin:
+    description: Полный доступ к Kazan Weapons
+    default: op
+    children:
+      kazanweapons.give: true
+      kazanweapons.use: true
+  kazanweapons.give:
+    description: Выдача оружия и патронов
+    default: op
+  kazanweapons.use:
+    description: Использование оружия
+    default: true

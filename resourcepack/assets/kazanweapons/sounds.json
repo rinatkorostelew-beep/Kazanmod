@@ -1,0 +1,62 @@
+{
+ "gun.pistol.shot": {
+  "sounds": [
+   "kazanweapons:gun/pistol_shot"
+  ]
+ },
+ "gun.revolver.shot": {
+  "sounds": [
+   "kazanweapons:gun/revolver_shot"
+  ]
+ },
+ "gun.smg.shot": {
+  "sounds": [
+   "kazanweapons:gun/smg_shot"
+  ]
+ },
+ "gun.shotgun.shot": {
+  "sounds": [
+   "kazanweapons:gun/shotgun_shot"
+  ]
+ },
+ "gun.rifle.shot": {
+  "sounds": [
+   "kazanweapons:gun/rifle_shot"
+  ]
+ },
+ "gun.empty": {
+  "sounds": [
+   "kazanweapons:gun/empty"
+  ]
+ },
+ "gun.mag.out": {
+  "sounds": [
+   "kazanweapons:gun/mag_out"
+  ]
+ },
+ "gun.mag.in": {
+  "sounds": [
+   "kazanweapons:gun/mag_in"
+  ]
+ },
+ "gun.cylinder.open": {
+  "sounds": [
+   "kazanweapons:gun/cylinder_open"
+  ]
+ },
+ "gun.cylinder.close": {
+  "sounds": [
+   "kazanweapons:gun/cylinder_close"
+  ]
+ },
+ "gun.shell.load": {
+  "sounds": [
+   "kazanweapons:gun/shell_load"
+  ]
+ },
+ "gun.pump": {
+  "sounds": [
+   "kazanweapons:gun/pump"
+  ]
+ }
+}

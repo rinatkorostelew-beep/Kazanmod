@@ -1,0 +1,83 @@
+# Тексты в формате MiniMessage. Плейсхолдеры в <угловых скобках> менять нельзя.
+prefix: "<dark_gray>[<#b3202a>KW</#b3202a>]</dark_gray> "
+
+no-permission: "<red>У вас нет прав для этого."
+player-not-found: "<red>Игрок <white><player></white> не найден."
+weapon-not-found: "<red>Предмет <white><id></white> не найден. <gray>Список: /kw list"
+weapon-disabled-give: "<red>Предмет <white><id></white> отключён в конфиге."
+invalid-amount: "<red>Количество должно быть от 1 до <white><max></white>."
+unknown-command: "<gray>Неизвестная подкоманда. <dark_gray>/kw help"
+usage-give: "<gray>Использование: <white>/kw give <игрок> <оружие> [количество]"
+given: "<gray>Выдано <item> <dark_gray>×<white><amount> <gray>игроку <white><player>"
+received: "<gray>Вы получили <item> <dark_gray>×<white><amount>"
+config-reloaded: "<green>Конфигурация перезагружена. <gray>Оружия: <white><weapons> <gray>Патронов: <white><ammo>"
+version: "<gray>Kazan Weapons <white>v<version> <dark_gray>• <gray>Paper 1.21.11"
+
+help:
+  - "<dark_gray><strikethrough>        </strikethrough> <#b3202a>Kazan Weapons <dark_gray><strikethrough>        </strikethrough>"
+  - "<gray>/kw help <dark_gray>— список команд"
+  - "<gray>/kw list <dark_gray>— список оружия"
+  - "<gray>/kw ammo <dark_gray>— информация о боеприпасах"
+  - "<gray>/kw give <игрок> <оружие> [кол-во] <dark_gray>— выдать (kazanweapons.give)"
+  - "<gray>/kw reload <dark_gray>— перезагрузить конфиг (kazanweapons.admin)"
+  - "<gray>/kw version <dark_gray>— версия плагина"
+
+list:
+  header: "<dark_gray><strikethrough>        </strikethrough> <#b3202a>Оружие <dark_gray><strikethrough>        </strikethrough>"
+  melee-title: "<gray>Ближний бой:"
+  gun-title: "<gray>Огнестрельное:"
+  ammo-title: "<gray>Боеприпасы:"
+  entry: "<dark_gray> ▪ <white><name> <dark_gray>(<gray><id><dark_gray>) <status>"
+
+ammo:
+  header: "<dark_gray><strikethrough>        </strikethrough> <#b3202a>Боеприпасы <dark_gray><strikethrough>        </strikethrough>"
+  held: "<gray>В руках: <white><weapon> <dark_gray>│ <gray>магазин <white><mag><dark_gray>/<white><size> <dark_gray>│ <gray>запас <white><reserve>"
+  not-holding: "<gray>Возьмите огнестрельное оружие в руку, чтобы увидеть его патроны."
+  entry: "<dark_gray> ▪ <white><name> <dark_gray>(<gray><id><dark_gray>) <gray>— <users>"
+  how-to: "<dark_gray>Выдача патронов: /kw give <игрок> ammo_<тип> [кол-во]"
+
+gun:
+  empty: "<red>Магазин пуст <dark_gray>[F — перезарядка]"
+  no-ammo: "<red>Нет патронов"
+  mag-full: "<gray>Магазин полон"
+  reload-cancel: "<gray>Перезарядка прервана"
+  disabled: "<red>Это оружие отключено"
+
+weapon:
+  disabled: "<red>Это оружие отключено"
+  broke: "<dark_red>✖ <gray>Ваше оружие <item> <gray>сломалось"
+
+use:
+  no-permission: "<red>Вам нельзя пользоваться оружием"
+
+pvp:
+  disabled: "<red>PvP здесь отключено"
+
+pack:
+  declined: "<yellow>Вы отказались от ресурспака — модели и звуки оружия не будут отображаться."
+  failed: "<red>Не удалось загрузить ресурспак."
+  kick: "<red>Для игры на сервере нужен ресурспак."
+
+hud:
+  gun: "<dark_gray>▌ <name> <dark_gray>│ <white><mag><dark_gray>/<gray><reserve> <dark_gray>▌"
+  gun-empty: "<dark_gray>▌ <name> <dark_gray>│ <red><mag><dark_gray>/<gray><reserve> <dark_red>пусто [F] <dark_gray>▌"
+  reload: "<dark_gray>▌ <name> <dark_gray>│ <yellow>Перезарядка <bar> <gray><left>с <dark_gray>▌"
+  melee: "<dark_gray>▌ <name> <dark_gray>│ <gray>прочность <white><dur><dark_gray>/<gray><maxdur> <dark_gray>▌"
+
+lore:
+  damage: "<dark_gray>▪ <gray>Урон: <white><value>"
+  speed: "<dark_gray>▪ <gray>Скорость атаки: <white><value>/с"
+  reach: "<dark_gray>▪ <gray>Дальность удара: <white><value> бл."
+  knockback: "<dark_gray>▪ <gray>Отбрасывание: <white><value>"
+  durability: "<dark_gray>▪ <gray>Прочность: <white><value>"
+  magazine: "<dark_gray>▪ <gray>Магазин: <white><value>"
+  fire-rate: "<dark_gray>▪ <gray>Скорострельность: <white><value> выстр./с"
+  reload: "<dark_gray>▪ <gray>Перезарядка: <white><value> с"
+  range: "<dark_gray>▪ <gray>Дальность: <white><value> бл."
+  spread: "<dark_gray>▪ <gray>Разброс: <white><value>°"
+  ammo-type: "<dark_gray>▪ <gray>Патроны: <value>"
+  mode-auto: "<dark_gray>▪ <gray>Режим: <white>автоматический"
+  mode-semi: "<dark_gray>▪ <gray>Режим: <white>одиночный"
+  rarity: "<rc>◆ <rn>"
+  hint-gun: "<dark_gray>ПКМ — выстрел • F — перезарядка"
+  pack-size: "<dark_gray>▪ <gray>В упаковке: <white><value> шт."

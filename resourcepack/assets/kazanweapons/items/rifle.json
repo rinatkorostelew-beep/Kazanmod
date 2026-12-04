@@ -1,0 +1,8 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "kazanweapons:item/rifle"
+ },
+ "oversized_in_gui": true,
+ "hand_animation_on_swap": false
+}

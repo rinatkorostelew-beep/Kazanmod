@@ -1,0 +1,7 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "kazanweapons:item/knuckles"
+ },
+ "oversized_in_gui": false
+}
